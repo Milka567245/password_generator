@@ -13,7 +13,8 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-          - name: Установить pip-audit
+
+      - name: Установить pip-audit
         run: pip install pip-audit
 
       - name: Проверить зависимости на уязвимости
@@ -21,3 +22,6 @@ jobs:
 
       - name: Запустить тесты
         run: python -m unittest test_password_generator.py
+
+
+
